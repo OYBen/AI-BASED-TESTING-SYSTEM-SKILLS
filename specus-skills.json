@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "packages": [
+    {
+      "id": "master-intake-evidence",
+      "name": "Master intake evidence",
+      "roles": [
+        "master"
+      ],
+      "hosts": [
+        "master-host"
+      ],
+      "entries": [
+        {
+          "id": "dingtalk-evidence",
+          "path": "skills/dingtalk-evidence/SKILL.md",
+          "capabilities": [
+            "dingtalk.document.read"
+          ],
+          "resume": "restartable-read"
+        }
+      ]
+    },
+    {
+      "id": "leader-planning-evidence",
+      "name": "Leader planning evidence",
+      "roles": [
+        "test-leader"
+      ],
+      "hosts": [
+        "runner"
+      ],
+      "entries": [
+        {
+          "id": "tapd-test-basis",
+          "path": "skills/tapd-test-basis/SKILL.md",
+          "capabilities": [
+            "tapd.story.read",
+            "tapd.defect.read"
+          ],
+          "resume": "restartable-read"
+        }
+      ]
+    }
+  ]
+}
